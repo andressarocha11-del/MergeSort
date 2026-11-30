@@ -22,7 +22,26 @@ static int esta_ordenado(int *v, int n) {
 }
 
 static double testar(int n, int decrescente) {
-    //IMPLEMENTAR AQUI
+    pVetor vetor = criar_vetor(n);
+
+    if(vetor == NULL) {
+        printf("Erro ao alocar memoria.\n");
+        return -1;
+    }
+    int* v = dados_vetor(vetor);
+    if(decrescente)
+        gerar_Decrescente(v, n);
+    else
+        gerar_Aleatorio(v, n);
+
+    double inicio = tempo_atual_ms();
+    mergeSort(v, 0, n - 1);
+    double fim = tempo_atual_ms();
+
+    if(!esta_ordenado(v, n))
+        printf("ERRO: vetor nao foi ordenado!\n");
+    destruir_vetor(vetor);
+    return fim - inicio;
 }
 
 int main(void) {
