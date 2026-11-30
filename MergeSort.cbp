@@ -31,9 +31,17 @@
 		<Compiler>
 			<Add option="-Wall" />
 		</Compiler>
+		<Unit filename="gerador.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="gerador.h" />
 		<Unit filename="main.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="mergeSort.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mergeSort.h" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>
