@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1796006728 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\mergesort\gerador.c
+	"gerador.h"
+	<stdlib.h>
+	<time.h>
+
+1796007259 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\mergesort\gerador.h
+
+1796006720 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\mergesort\mergesort.c
+	"mergeSort.h"
+	<stdlib.h>
+
+1796005395 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\mergesort\mergesort.h
+
+1796007334 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\mergesort\main.c
+	<stdio.h>
+	<time.h>
+	"mergeSort.h"
+	"gerador.h"
+
